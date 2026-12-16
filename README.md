@@ -1,1 +1,1 @@
-# tdp_Snowflake_Swiggy_Project
+A Snowflake Data Analytics project analyzing Swiggy food delivery data, covering data loading, SQL transformations, data exploration, customer behavior, restaurant performance, order trends, and revenue analysis using real-world datasets.
